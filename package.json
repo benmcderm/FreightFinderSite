@@ -6,10 +6,18 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "build": "vite build",
-    "serve": "node serve.mjs"
+    "serve": "node serve.mjs",
+    "test": "node --test test/*.test.js",
+    "test:rules": "node --test test/publication.emulator.js"
   },
   "devDependencies": {
+    "@firebase/rules-unit-testing": "6.0.0",
     "typescript": "~5.9.3",
     "vite": "^7.1.0"
+  },
+  "dependencies": {
+    "firebase": "13.5.0",
+    "papaparse": "5.7.1",
+    "read-excel-file": "9.3.26"
   }
 }

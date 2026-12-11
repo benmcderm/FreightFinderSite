@@ -13,7 +13,7 @@ export const SITE = {
   COMPANY: '1771 Co',
   PRICE_MONTH: '$9.99',
   PRICE_YEAR: '$79.99',
-  LASTMOD: '2026-09-05', // bump when page content changes (sitemap <lastmod>)
+  LASTMOD: '2026-12-11', // bump when page content changes (sitemap <lastmod>)
   // Google Search Console HTML-tag token for benmcderm@gmail.com (the token is
   // per Google account, not per site — same value carbles.app uses).
   GSC_VERIFICATION: 'EyaN4qlOMBFwTgKrwpPrx6VJ4vt2A3POfEt4VMkQ2V4',
@@ -23,6 +23,7 @@ export const SITE = {
 
 export const SITEMAP_PATHS = [
   '/',
+  '/post-a-load/',
   '/load-board-app/',
   '/how-to-find-loads/',
   '/truck-loads-near-me/',

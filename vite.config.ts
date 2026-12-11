@@ -53,6 +53,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: page('.'),
+        broker: page('post-a-load'),
         loadboardapp: page('load-board-app'),
         findloads: page('how-to-find-loads'),
         nearme: page('truck-loads-near-me'),

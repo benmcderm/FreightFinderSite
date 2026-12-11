@@ -14,14 +14,14 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{{BRAND}}">
 <meta property="og:title" content="{{BRAND}} — The Load Board App That Finds Loads Near You">
-<meta property="og:description" content="Thousands of truck loads sorted by distance from your truck. Van, flatbed and reefer filters, rate per mile, and one-tap calling. iPhone and Android.">
+<meta property="og:description" content="Find truck loads sorted by distance from your truck. Van, flatbed and reefer filters, rate per mile, and one-tap calling. iPhone and Android.">
 <meta property="og:url" content="{{ORIGIN}}/">
 <meta property="og:image" content="{{ORIGIN}}/img/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{BRAND}} — The Load Board App That Finds Loads Near You">
-<meta name="twitter:description" content="Thousands of truck loads sorted by distance from your truck. Van, flatbed and reefer filters, rate per mile, and one-tap calling.">
+<meta name="twitter:description" content="Find truck loads sorted by distance from your truck. Van, flatbed and reefer filters, rate per mile, and one-tap calling.">
 <meta name="twitter:image" content="{{ORIGIN}}/img/og-image.png">
 <script type="application/ld+json">
 {
@@ -57,7 +57,7 @@
         {
           "@type": "Question",
           "name": "What is {{BRAND}}?",
-          "acceptedAnswer": { "@type": "Answer", "text": "{{BRAND}} is a load board app for truck drivers and owner-operators. It gathers publicly posted truck loads from across the country, refreshes them every hour, and shows them on a map sorted by how far the pickup is from your truck, with the posted rate, rate per mile, equipment type, weight, pickup date and a Call Now button for the shipper or broker." }
+          "acceptedAnswer": { "@type": "Answer", "text": "{{BRAND}} is a load board app for truck drivers and owner-operators. It shows available truck loads on a map sorted by how far the pickup is from your truck, with the posted rate, rate per mile, equipment type, weight, pickup date and a Call Now button for the shipper or broker." }
         },
         {
           "@type": "Question",
@@ -67,7 +67,7 @@
         {
           "@type": "Question",
           "name": "Where do the loads come from?",
-          "acceptedAnswer": { "@type": "Answer", "text": "{{BRAND}} collects loads that shippers and brokers post publicly on free load boards, adds the pickup location, distance from you, equipment class and phone number, and refreshes the list every hour. When a load has no posted rate, the app shows a conservative estimate based on national average spot rates for that equipment type." }
+          "acceptedAnswer": { "@type": "Answer", "text": "{{BRAND}} shows freight posted by shippers and brokers, with pickup locations, equipment and dispatch numbers. Availability varies by market. When a load has no posted rate, the app shows a conservative estimate based on national average spot rates for that equipment type." }
         },
         {
           "@type": "Question",
@@ -110,6 +110,7 @@
     <img src="/img/app-icon.png" alt="" width="36" height="36">
     <a class="name" href="/">{{BRAND}}</a>
     <nav>
+      <a class="post" href="/post-a-load/">Post a load</a>
       <a href="/load-board-app/">Guides</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
@@ -122,11 +123,12 @@
 
   <div class="hero">
     <h1>{{BRAND}} — the load board app that finds loads near your truck</h1>
-    <p class="pitch">Thousands of truck loads, refreshed every hour and sorted by how far the pickup is from you. Filter van, flatbed or reefer, check the rate per mile, and tap Call Now to book. iPhone and Android.</p>
+    <p class="pitch">Find available freight sorted by distance from your truck. Filter van, flatbed or reefer, check the rate per mile, and tap Call Now to book. iPhone and Android.</p>
     <div class="badges">
       <a href="{{IOS_URL}}"><img src="/img/app-store-badge.svg" alt="Download {{BRAND}} on the App Store for iPhone and iPad" height="54"></a>
       <a href="{{PLAY_URL}}"><img src="/img/google-play-badge.png" alt="Get {{BRAND}} on Google Play for Android" height="54"></a>
     </div>
+    <p class="post-intro">Have freight to move? <a href="/post-a-load/">Post a load or upload a spreadsheet for free →</a></p>
     <div class="shots">
       <img src="/img/01-loads-near-me.webp" alt="{{BRAND}} load list sorted nearest-first, with rate, equipment type, pickup date and miles away" width="520" height="1131" fetchpriority="high" decoding="async">
       <img src="/img/02-map.webp" alt="{{BRAND}} map view showing clustered truck loads around your location" width="520" height="1131" loading="lazy" decoding="async">
@@ -137,7 +139,7 @@
   <section id="about">
     <h2>What is {{BRAND}}?</h2>
     <p>{{BRAND}} is a <b>load board app for truckers</b>, owner-operators and small fleets. Instead of scrolling a website built for a desk, you open the app in the cab and see the loads that are actually <b>near your truck</b>: on a map, or in a list sorted by distance, best rate, or estimated profit. Every load shows the equipment type, weight, pickup date, posted rate and rate per mile, and a <b>Call Now</b> button that dials the shipper or broker who posted it.</p>
-    <p>The board is built from loads that shippers and brokers post publicly, refreshed every hour, with phone numbers and pickup coordinates filled in so you spend your time calling, not searching. {{BRAND}} is not a broker and never takes a cut. New to finding your own freight? Start with <a href="/how-to-find-loads/">how to find loads for your truck</a>, or see how it compares in our <a href="/load-board-app/">load board app guide</a>.</p>
+    <p>Shippers and brokers can post their freight and include a direct dispatch number. Availability varies by region and day. {{BRAND}} is not a broker and never takes a cut. New to finding your own freight? Start with <a href="/how-to-find-loads/">how to find loads for your truck</a>, or see how it compares in our <a href="/load-board-app/">load board app guide</a>.</p>
   </section>
 
   <section id="features">
@@ -150,7 +152,7 @@
       <li><b>Estimated profit</b> — enter your operating cost per mile and sort by what a load actually leaves you.</li>
       <li><b>Call Now</b> — the poster's phone number is on the load; one tap to call and book direct.</li>
       <li><b>Daily load alerts</b> — a push notification each day with fresh loads within 50, 100, 200 or 300 miles of you.</li>
-      <li><b>Refreshed hourly</b> — thousands of loads across the US, checked every hour so stale posts drop off.</li>
+      <li><b>Pickup dates</b> — the board hides loads once their pickup day has passed.</li>
       <li><b>Works offline</b> — the last board is cached, so you can keep reading in dead zones.</li>
     </ul>
   </section>
@@ -192,7 +194,7 @@
     <h2>Frequently asked questions</h2>
     <details>
       <summary>What is {{BRAND}}?</summary>
-      <p>{{BRAND}} is a load board app for truck drivers and owner-operators. It gathers publicly posted truck loads from across the country, refreshes them every hour, and shows them on a map sorted by how far the pickup is from your truck, with the posted rate, rate per mile, equipment type, weight, pickup date and a Call Now button for the shipper or broker.</p>
+      <p>{{BRAND}} is a load board app for truck drivers and owner-operators. It shows available truck loads on a map sorted by how far the pickup is from your truck, with the posted rate, rate per mile, equipment type, weight, pickup date and a Call Now button for the shipper or broker.</p>
     </details>
     <details>
       <summary>Is {{BRAND}} free?</summary>
@@ -200,7 +202,7 @@
     </details>
     <details>
       <summary>Where do the loads come from?</summary>
-      <p>{{BRAND}} collects loads that shippers and brokers post publicly on free load boards, adds the pickup location, distance from you, equipment class and phone number, and refreshes the list every hour. When a load has no posted rate, the app shows a conservative estimate based on national average spot rates for that equipment type. More in <a href="/free-load-boards/">free load boards for truckers</a>.</p>
+      <p>{{BRAND}} shows freight posted by shippers and brokers, with pickup locations, equipment and dispatch numbers. Availability varies by market. When a load has no posted rate, the app shows a conservative estimate based on national average spot rates for that equipment type. More in <a href="/free-load-boards/">free load boards for truckers</a>.</p>
     </details>
     <details>
       <summary>Is {{BRAND}} a broker?</summary>
@@ -233,6 +235,7 @@
 <footer class="site">
   <div class="wrap">
     <nav>
+      <a class="post" href="/post-a-load/">Post a load</a>
       <a href="/load-board-app/">Best load board apps</a>
       <a href="/how-to-find-loads/">How to find loads</a>
       <a href="/truck-loads-near-me/">Truck loads near me</a>

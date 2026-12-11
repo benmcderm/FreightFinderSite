@@ -1,0 +1,7 @@
+{
+  "projectId": "freight-finder",
+  "authDomain": "freight-finder.firebaseapp.com",
+  "appId": "1:537189304729:web:d52638479f7d0a8c87eb08",
+  "apiKey": "AIzaSyCFg6VVuQdPjYHx695tc4shICeYrwFhL6c",
+  "databaseURL": "https://freight-finder.firebaseio.com"
+}

@@ -91,3 +91,10 @@ article.guide .callout { background: #fff3e0; border-left: 4px solid var(--accen
   header.site, footer.site, .badges, .cta, .cta-box, .breadcrumbs, .related { display: none; }
   a { color: #111; text-decoration: none; }
 }
+
+header.site nav .post, .post-intro a { color: #b53510; font-weight: 700; }
+.post-intro { margin: -8px 0 28px; }
+@media (max-width: 720px) {
+  header.site .wrap:has(.post) { flex-wrap: wrap; }
+  header.site nav:has(.post) { margin-left: 0; width: 100%; gap: 6px 16px; font-size: 15px; }
+}
