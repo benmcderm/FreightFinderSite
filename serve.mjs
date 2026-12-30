@@ -5,6 +5,7 @@
 // pruned after the deploy build, so this must not import anything from
 // node_modules.
 import { createServer } from 'node:http';
+import { redirectFor } from './domains.mjs';
 import { readFile, stat } from 'node:fs/promises';
 import { extname, join, normalize, resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -43,6 +44,11 @@ createServer(async (req, res) => {
   try {
     if (req.method !== 'GET' && req.method !== 'HEAD') {
       res.writeHead(405).end();
+      return;
+    }
+    const redirect = redirectFor(req.headers.host, req.url);
+    if (redirect) {
+      res.writeHead(redirect.status, { location: redirect.to }).end();
       return;
     }
     const pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
