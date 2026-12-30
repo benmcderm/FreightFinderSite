@@ -10,27 +10,26 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="{{BRAND}} Privacy Policy">
 <meta property="og:url" content="{{ORIGIN}}/privacy/">
-<link rel="icon" href="/img/favicon.png">
-<link rel="apple-touch-icon" href="/img/app-icon.png">
-<link rel="stylesheet" href="/site.css">
+<link rel="icon" href="/img/rigrange-favicon.png">
+<link rel="apple-touch-icon" href="/img/rigrange-touch.png">
+<link rel="stylesheet" href="/site.css?v=rr1">
 <meta name="apple-itunes-app" content="app-id={{APP_ID}}">
 <meta property="og:site_name" content="{{BRAND}}">
-<meta property="og:image" content="{{ORIGIN}}/img/og-image.png">
+<meta property="og:image" content="{{ORIGIN}}/img/rigrange-social.png">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id={{GA_MEASUREMENT_ID}}"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  gtag(js, new Date());
-  gtag(config, '{{GA_MEASUREMENT_ID}}');
+  gtag('js', new Date());
+  gtag('config', '{{GA_MEASUREMENT_ID}}');
 </script>
 </head>
 <body>
 
 <header class="site">
   <div class="wrap">
-    <img src="/img/app-icon.png" alt="" width="36" height="36">
-    <a class="name" href="/">{{BRAND}}</a>
+    <a class="name" href="/"><img src="/img/rigrange.svg" width="180" height="35" alt="{{BRAND}}"></a>
     <nav>
       <a class="post" href="/post-a-load/">Post a load</a>
       <a href="/load-board-app/">Guides</a>

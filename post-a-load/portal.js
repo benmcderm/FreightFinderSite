@@ -336,7 +336,7 @@ function authScreen(create) {
     ? 'Open the verification link in your email, then return here.'
     : create
       ? 'Use a work email for company verification.'
-      : 'Use your Freight Finder account to manage postings.';
+      : `Use your existing ${$('authIntro').dataset.brand} account to manage postings.`;
   $('verifyText').textContent = user?.email || '';
   $('authAction').textContent = create ? 'Create account' : 'Sign in';
   $('authToggle').textContent = create ? 'Have an account? Sign in' : 'Create a free account';

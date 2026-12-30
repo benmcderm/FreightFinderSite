@@ -1,12 +1,12 @@
-/* Freight Finder site — shared styles. Light, road-orange, fast. */
+/* RigRange · Rally Red */
 :root {
   --bg: #ffffff;
   --bg-raised: #f5f6f8;
-  --ink: #111111;
+  --ink: #181d26;
   --ink-soft: #55606e;
-  --accent: #ed4f24;
-  --accent-dark: #c93f18;
-  --blue: #007aff;
+  --accent: #e51735;
+  --accent-dark: #c20e29;
+  --tint: #fff0f3;
   --line: #e4e7ec;
   --max: 960px;
 }
@@ -23,19 +23,37 @@ a { color: var(--accent-dark); }
 img { max-width: 100%; height: auto; }
 .wrap { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
 
-header.site { padding: 14px 0; border-bottom: 1px solid var(--line); }
+header.site { padding: 18px 0; border-bottom: 1px solid var(--line); }
+header.site .wrap, .hero .wrap { max-width: 1160px; padding-inline: clamp(20px, 4vw, 48px); }
 header.site .wrap { display: flex; align-items: center; gap: 12px; }
-header.site img { width: 36px; height: 36px; border-radius: 8px; }
-header.site .name { font-weight: 700; font-size: 1.1em; color: var(--ink); text-decoration: none; }
-header.site nav { margin-left: auto; display: flex; gap: 18px; flex-wrap: wrap; }
-header.site nav a { color: var(--ink-soft); text-decoration: none; font-size: 0.95em; }
-header.site nav a:hover { color: var(--ink); }
-
-.hero { padding: 56px 0 40px; text-align: center; }
-.hero h1 { font-size: clamp(1.6em, 4.5vw, 2.5em); line-height: 1.2; margin: 0 0 14px; }
-.hero .pitch { color: var(--ink-soft); font-size: 1.15em; max-width: 640px; margin: 0 auto 26px; }
+header.site .name { flex-shrink: 0; }
+header.site .name img { display: block; width: clamp(146px, 16vw, 188px); }
+header.site nav { margin-left: auto; display: flex; align-items: center; gap: clamp(14px, 2.2vw, 32px); flex-wrap: wrap; }
+header.site nav a { color: var(--ink); font-size: 0.95em; font-weight: 600; text-decoration: none; }
+header.site nav a:hover { color: var(--accent-dark); }
+header.site nav .post { order: 1; color: white; padding: 9px 19px; background: var(--accent); border-radius: 8px; }
+header.site nav .post:hover { background: var(--accent-dark); color: white; }
+.hero {
+  display: grid; align-items: center; min-height: clamp(470px, 42vw, 780px);
+  padding: 64px 0; color: white; background: linear-gradient(90deg, #0c1018ed 0%, #11162299 36%, transparent 67%),
+    url('/img/rigrange-truck.webp') center center / cover no-repeat, var(--ink);
+}
+.hero .wrap { width: 100%; }
+.hero .identity { display: flex; align-items: center; gap: 10px; margin: 0 0 18px; font-size: 12px; font-weight: 700; letter-spacing: 1.7px; text-transform: uppercase; }
+.hero .identity::before { content: ''; width: 26px; height: 4px; background: var(--accent); transform: skew(-16deg); }
+.hero h1 { font-size: clamp(42px, 5.1vw, 75px); font-weight: 770; line-height: 1.05; letter-spacing: -0.028em; word-spacing: .04em; margin: 0; }
+.hero .pitch { max-width: min(435px, 43%); font-size: clamp(17px, 1.36vw, 20px); line-height: 1.5; margin: 20px 0 26px; color: #f4f5f8; }
+.hero .badges { margin: 0; justify-content: flex-start; gap: 14px; }
+.broker-strip { background: var(--bg-raised); text-align: center; border-bottom: 1px solid var(--line); }
+.broker-strip p { padding-block: 20px; }
+.broker-strip a { margin-left: 8px; font-weight: 600; text-underline-offset: 4px; text-wrap: balance; }
+.showcase { text-align: center; padding-top: 48px; }
+.showcase h2 { margin: 0; font-size: clamp(28px, 3.5vw, 40px); letter-spacing: -.025em; line-height: 1.15; text-wrap: balance; }
+.showcase p { margin: 10px 0 28px; }
 .badges { display: flex; gap: 14px; justify-content: center; align-items: center; flex-wrap: wrap; margin-bottom: 36px; }
-.badges img { height: 54px; width: auto; }
+.badges img { display: block; height: clamp(42px, 4.2vw, 52px); width: auto; }
+.badges img[src*="google-play-badge"] { transform: scale(1.43); transform-origin: 14% center; }
+.badges { padding-right: clamp(24px, 3.5vw, 46px); }
 .shots { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
 .shots img {
   width: min(240px, 28vw);
@@ -83,7 +101,7 @@ article.guide table { border-collapse: collapse; width: 100%; margin: 12px 0; fo
 article.guide th, article.guide td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
 article.guide th { color: var(--accent-dark); white-space: nowrap; }
 article.guide .table-wrap { overflow-x: auto; }
-article.guide .callout { background: #fff3e0; border-left: 4px solid var(--accent); padding: 10px 16px; border-radius: 0 8px 8px 0; margin: 16px 0; }
+article.guide .callout { background: var(--tint); border-left: 4px solid var(--accent); padding: 10px 16px; border-radius: 0 8px 8px 0; margin: 16px 0; }
 .breadcrumbs { font-size: 0.9em; color: var(--ink-soft); margin: 18px 0 0; }
 .related { background: var(--bg-raised); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; margin: 18px 0; line-height: 2; }
 
@@ -92,9 +110,21 @@ article.guide .callout { background: #fff3e0; border-left: 4px solid var(--accen
   a { color: #111; text-decoration: none; }
 }
 
-header.site nav .post, .post-intro a { color: #b53510; font-weight: 700; }
-.post-intro { margin: -8px 0 28px; }
 @media (max-width: 720px) {
+  header.site { padding-block: 14px; }
   header.site .wrap:has(.post) { flex-wrap: wrap; }
-  header.site nav:has(.post) { margin-left: 0; width: 100%; gap: 6px 16px; font-size: 15px; }
+  header.site nav:has(.post) { margin-left: 0; width: 100%; gap: 6px 14px; font-size: 15px; }
+  header.site nav .post { position: absolute; right: 20px; top: 9px; padding: 7px 16px; }
+  .hero { min-height: 0; padding: 38px 0 53vw;
+    background: linear-gradient(to top, transparent 38vw, #10141b 56vw),
+      url('/img/rigrange-truck.webp') right bottom / auto 56vw no-repeat, #10141b; }
+  .hero .pitch { max-width: 410px; margin: 15px 0 20px; }
+  .hero .identity { margin-bottom: 14px; }
+  .badges { padding-right: 9vw; }
+  .hero h1 { font-size: clamp(34px, 10.6vw, 55px); }
+  .badges img { height: min(11.8vw, 52px); }
+  .broker-strip a { margin: 0; display: block; }
+  .showcase { padding-top: 32px; }
+  .shots { gap: 7px; }
+  .shots img { border-radius: 10px; width: calc((100% - 14px) / 3); }
 }

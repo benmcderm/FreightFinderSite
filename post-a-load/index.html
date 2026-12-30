@@ -9,16 +9,18 @@
       content="Post available truckloads for free. Enter a lane or upload a spreadsheet, share your dispatch number with drivers, and remove covered freight."
     />
     <link rel="canonical" href="{{ORIGIN}}/post-a-load/" />
-    <link rel="icon" href="/img/favicon.png" />
-    <link rel="stylesheet" href="/site.css" />
+    <link rel="icon" href="/img/rigrange-favicon.png" />
+    <link rel="apple-touch-icon" href="/img/rigrange-touch.png" />
+    <meta property="og:site_name" content="{{BRAND}}" />
+    <meta property="og:image" content="{{ORIGIN}}/img/rigrange-social.png" />
+    <link rel="stylesheet" href="/site.css?v=rr1" />
     <link rel="stylesheet" href="./portal.css" />
     <script type="module" src="./portal.js"></script>
   </head>
   <body>
     <header class="site">
       <div class="wrap">
-        <img src="/img/app-icon.png" alt="" width="36" height="36" />
-        <a class="name" href="/">{{BRAND}}</a>
+        <a class="name" href="/"><img src="/img/rigrange.svg" width="180" height="35" alt="{{BRAND}}"></a>
         <nav>
           <a href="/support/">Help</a
           ><button id="account" class="link" type="button">Sign in</button>
@@ -118,8 +120,8 @@
               and states, pickup date, equipment and weight in pounds. Total USD rate is optional.
             </p>
             <p class="downloads">
-              <a href="/freight-finder-loads.xlsx" download>Excel template ↓</a
-              ><a href="/freight-finder-loads.csv" download>CSV template ↓</a>
+              <a href="/freight-finder-loads.xlsx" download="rigrange-loads.xlsx">Excel template ↓</a
+              ><a href="/freight-finder-loads.csv" download="rigrange-loads.csv">CSV template ↓</a>
             </p>
             <label id="drop"
               ><b>Choose a file or drop it here</b
@@ -146,7 +148,7 @@
             <path fill="#ffd49c" d="M0 33L85 78 169 33 240 73 297 48 360 77V146H0Z" />
             <path fill="#ee9363" d="M0 74L80 48 191 96 246 78 360 46V146H0Z" />
             <path fill="#bc5739" d="M0 71L103 93 180 81 264 103 360 75V146H0Z" />
-            <path fill="#233545" d="M0 100L360 96V146H0Z" />
+            <path fill="var(--ink)" d="M0 100L360 96V146H0Z" />
             <path
               stroke="#fff"
               stroke-width="2"
@@ -157,10 +159,10 @@
             <g transform="translate(64 50) rotate(-1)">
               <rect x="4" width="145" height="59" rx="3" fill="#fff" />
               <path stroke="#9dabb0" stroke-width="2" d="M11 52H143M12 6V46" />
-              <path fill="#eb5225" d="M155 12Q173 12 183 22L199 45 218 50V64H153Z" />
+              <path fill="var(--accent)" d="M155 12Q173 12 183 22L199 45 218 50V64H153Z" />
               <path fill="#1a3241" d="M170 25H181L193 44H170Z" />
               <path d="M0 63H218" stroke="#101f2b" stroke-width="5" />
-              <path d="M33 25h62m-48 8h36" stroke="#ed4f24" stroke-width="5" />
+              <path d="M33 25h62m-48 8h36" stroke="var(--accent)" stroke-width="5" />
               <g fill="#e3e6ea" stroke="#101f2b" stroke-width="7">
                 <circle cx="26" cy="64" r="9" />
                 <circle cx="47" cy="64" r="9" />
@@ -187,7 +189,7 @@
         </aside>
         <div class="panel pad" id="authPanel" hidden>
           <h2 id="authTitle">Sign in</h2>
-          <p id="authIntro">Use your existing Freight Finder account.</p>
+          <p id="authIntro" data-brand="{{BRAND}}">Use your existing {{BRAND}} account to manage postings.</p>
           <form id="authForm">
             <label
               >Work email<input

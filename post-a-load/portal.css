@@ -1,6 +1,6 @@
 body {
   background: #f5f7fa;
-  color: #17283a;
+  color: var(--ink);
   line-height: 1.5;
 }
 header.site,
@@ -27,7 +27,7 @@ header.site nav {
 .eyebrow {
   margin: 0 0 5px;
   letter-spacing: 1.7px;
-  color: #b73913;
+  color: var(--accent-dark);
   font-size: 12px;
   font-weight: 800;
 }
@@ -116,7 +116,7 @@ input:focus-visible,
 select:focus-visible,
 summary:focus-visible,
 a:focus-visible {
-  outline: 3px solid #3074ad;
+  outline: 3px solid var(--ink);
   outline-offset: 2px;
 }
 .primary {
@@ -131,7 +131,7 @@ a:focus-visible {
   margin-top: 24px;
 }
 .primary:hover:not(:disabled) {
-  background: #ac3214;
+  background: var(--ink);
 }
 .secondary {
   background: #fff;
@@ -144,7 +144,7 @@ a:focus-visible {
 .link {
   padding: 10px 0;
   margin: 6px 20px 0 0;
-  color: #b73714;
+  color: var(--accent-dark);
 }
 header .link {
   margin: 0;
@@ -170,7 +170,7 @@ header .link {
 .tabs button[aria-pressed='true'] {
   background: white;
   box-shadow: 0 1px 4px #112e4b21;
-  color: #192e42;
+  color: var(--ink);
 }
 .tabs svg {
   fill: none;
@@ -205,7 +205,7 @@ label {
 }
 .end {
   border-radius: 2px;
-  border-color: #182c42;
+  border-color: var(--ink);
 }
 input,
 select {
@@ -242,7 +242,7 @@ small {
   margin: 18px 0;
 }
 #drop.hover {
-  background: #fff4e9;
+  background: var(--tint);
   border-color: var(--accent-dark);
 }
 #file {
@@ -254,7 +254,7 @@ small {
   font-size: 14px;
 }
 #file::file-selector-button {
-  background: #243950;
+  background: var(--ink);
   border: none;
   padding: 9px;
   color: white;
@@ -301,8 +301,8 @@ summary {
   content: counter(st);
   display: grid;
   place-items: center;
-  background: #ffefe4;
-  color: #b53510;
+  background: var(--tint);
+  color: var(--accent-dark);
   font-weight: 700;
   min-width: 26px;
   height: 26px;

@@ -3,7 +3,7 @@
 // `site-tokens` plugin in vite.config.ts (which also generates robots.txt and
 // sitemap.xml from ORIGIN/LASTMOD). The plugin only matches [A-Z_]+ keys.
 export const SITE = {
-  BRAND: 'Freight Finder',
+  BRAND: 'RigRange',
   DOMAIN: 'freightfinder.app',
   ORIGIN: 'https://freightfinder.app',
   APP_ID: '849725731', // Apple App Store numeric id (Smart App Banner)
@@ -13,7 +13,7 @@ export const SITE = {
   COMPANY: '1771 Co',
   PRICE_MONTH: '$9.99',
   PRICE_YEAR: '$79.99',
-  LASTMOD: '2026-12-11', // bump when page content changes (sitemap <lastmod>)
+  LASTMOD: '2026-12-29', // bump when page content changes (sitemap <lastmod>)
   // Google Search Console HTML-tag token for benmcderm@gmail.com (the token is
   // per Google account, not per site — same value carbles.app uses).
   GSC_VERIFICATION: 'EyaN4qlOMBFwTgKrwpPrx6VJ4vt2A3POfEt4VMkQ2V4',

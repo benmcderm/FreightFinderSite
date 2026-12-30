@@ -5,10 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{BRAND}}: Load Board App to Find Truck Loads Near You</title>
 <meta name="description" content="Load board app for truckers: see loads near your truck on a map, sort by distance or rate per mile, and call the shipper with one tap. Free on iPhone and Android.">
+<link rel="preload" href="/img/rigrange-truck.webp" as="image" fetchpriority="high">
 <link rel="canonical" href="{{ORIGIN}}/">
-<link rel="icon" href="/img/favicon.png">
-<link rel="apple-touch-icon" href="/img/app-icon.png">
-<link rel="stylesheet" href="/site.css">
+<link rel="icon" href="/img/rigrange-favicon.png">
+<link rel="apple-touch-icon" href="/img/rigrange-touch.png">
+<link rel="stylesheet" href="/site.css?v=rr1">
 <meta name="apple-itunes-app" content="app-id={{APP_ID}}">
 <meta name="google-site-verification" content="{{GSC_VERIFICATION}}">
 <meta property="og:type" content="website">
@@ -16,19 +17,20 @@
 <meta property="og:title" content="{{BRAND}} — The Load Board App That Finds Loads Near You">
 <meta property="og:description" content="Find truck loads sorted by distance from your truck. Van, flatbed and reefer filters, rate per mile, and one-tap calling. iPhone and Android.">
 <meta property="og:url" content="{{ORIGIN}}/">
-<meta property="og:image" content="{{ORIGIN}}/img/og-image.png">
+<meta property="og:image" content="{{ORIGIN}}/img/rigrange-social.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{BRAND}} — The Load Board App That Finds Loads Near You">
 <meta name="twitter:description" content="Find truck loads sorted by distance from your truck. Van, flatbed and reefer filters, rate per mile, and one-tap calling.">
-<meta name="twitter:image" content="{{ORIGIN}}/img/og-image.png">
+<meta name="twitter:image" content="{{ORIGIN}}/img/rigrange-social.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "MobileApplication",
+      "alternateName": "Freight Finder",
       "name": "{{BRAND}}",
       "operatingSystem": "iOS",
       "applicationCategory": "BusinessApplication",
@@ -37,10 +39,11 @@
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
       "author": { "@type": "Organization", "name": "{{COMPANY}}" },
       "url": "{{ORIGIN}}/",
-      "image": "{{ORIGIN}}/img/og-image.png"
+      "image": "{{ORIGIN}}/img/rigrange-social.png"
     },
     {
       "@type": "MobileApplication",
+      "alternateName": "Freight Finder",
       "name": "{{BRAND}}",
       "operatingSystem": "Android",
       "applicationCategory": "BusinessApplication",
@@ -49,7 +52,7 @@
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
       "author": { "@type": "Organization", "name": "{{COMPANY}}" },
       "url": "{{ORIGIN}}/",
-      "image": "{{ORIGIN}}/img/og-image.png"
+      "image": "{{ORIGIN}}/img/rigrange-social.png"
     },
     {
       "@type": "FAQPage",
@@ -81,8 +84,8 @@
         },
         {
           "@type": "Question",
-          "name": "Is {{BRAND}} the same as freightfinder.com?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. {{BRAND}} is an independent mobile app for iPhone and Android made by {{COMPANY}}, and it is not affiliated with the freightfinder.com website. The app's advantage is location: it sorts loads by distance from your truck and sends daily alerts for loads within the radius you choose." }
+          "name": "What happened to the Freight Finder app?",
+          "acceptedAnswer": { "@type": "Answer", "text": "{{BRAND}} is the new name for the Freight Finder app from {{COMPANY}}. Your existing account and subscription still work. The app is independent of freightfinder.com." }
         },
         {
           "@type": "Question",
@@ -107,8 +110,7 @@
 
 <header class="site">
   <div class="wrap">
-    <img src="/img/app-icon.png" alt="" width="36" height="36">
-    <a class="name" href="/">{{BRAND}}</a>
+    <a class="name" href="/"><img src="/img/rigrange.svg" width="180" height="35" alt="{{BRAND}}"></a>
     <nav>
       <a class="post" href="/post-a-load/">Post a load</a>
       <a href="/load-board-app/">Guides</a>
@@ -119,18 +121,28 @@
   </div>
 </header>
 
-<main class="wrap">
+<main>
 
   <div class="hero">
-    <h1>{{BRAND}} — the load board app that finds loads near your truck</h1>
-    <p class="pitch">Find available freight sorted by distance from your truck. Filter van, flatbed or reefer, check the rate per mile, and tap Call Now to book. iPhone and Android.</p>
-    <div class="badges">
-      <a href="{{IOS_URL}}"><img src="/img/app-store-badge.svg" alt="Download {{BRAND}} on the App Store for iPhone and iPad" height="54"></a>
-      <a href="{{PLAY_URL}}"><img src="/img/google-play-badge.png" alt="Get {{BRAND}} on Google Play for Android" height="54"></a>
+    <div class="wrap">
+      <p class="identity">Formerly Freight Finder</p>
+      <h1>Find loads <br>near your truck.</h1>
+      <p class="pitch">See pickup distances, compare rates and call dispatch from one load board app.</p>
+      <div class="badges">
+        <a href="{{IOS_URL}}"><img src="/img/app-store-badge.svg" alt="Download {{BRAND}} on the App Store for iPhone and iPad" height="54"></a>
+        <a href="{{PLAY_URL}}"><img src="/img/google-play-badge.png" alt="Get {{BRAND}} on Google Play for Android" height="54"></a>
+      </div>
     </div>
-    <p class="post-intro">Have freight to move? <a href="/post-a-load/">Post a load or upload a spreadsheet for free →</a></p>
+  </div>
+  <div class="broker-strip">
+    <p class="wrap"><b>Have freight to move?</b> <a href="/post-a-load/">Post for free or upload a spreadsheet →</a></p>
+  </div>
+  <div class="wrap">
+  <div class="showcase">
+    <h2>Compare loads before you call</h2>
+    <p class="muted">Examples from the previous app design. Loads vary by location and day.</p>
     <div class="shots">
-      <img src="/img/01-loads-near-me.webp" alt="{{BRAND}} load list sorted nearest-first, with rate, equipment type, pickup date and miles away" width="520" height="1131" fetchpriority="high" decoding="async">
+      <img src="/img/01-loads-near-me.webp" alt="{{BRAND}} load list sorted nearest-first, with rate, equipment type, pickup date and miles away" width="520" height="1131" loading="lazy" decoding="async">
       <img src="/img/02-map.webp" alt="{{BRAND}} map view showing clustered truck loads around your location" width="520" height="1131" loading="lazy" decoding="async">
       <img src="/img/03-load-detail.webp" alt="{{BRAND}} load detail with route map, rate per mile, weight, pickup date and Call Now" width="520" height="1131" loading="lazy" decoding="async">
     </div>
@@ -213,8 +225,8 @@
       <p>Dry van, reefer and flatbed loads are the bulk of the board, with step deck, drop deck, RGN and other specialized equipment included when they are posted. Filters let you show only van, flatbed or reefer loads.</p>
     </details>
     <details>
-      <summary>Is {{BRAND}} the same as freightfinder.com?</summary>
-      <p>No. {{BRAND}} is an independent mobile app for iPhone and Android made by {{COMPANY}}, and it is not affiliated with the freightfinder.com website. The app's advantage is location: it sorts loads by distance from your truck and sends daily alerts for loads within the radius you choose.</p>
+      <summary>What happened to the Freight Finder app?</summary>
+      <p>{{BRAND}} is the new name for the Freight Finder app from {{COMPANY}}. Your existing account and subscription still work. The app is independent of freightfinder.com.</p>
     </details>
     <details>
       <summary>Does {{BRAND}} work on Android?</summary>
@@ -230,6 +242,7 @@
     </div>
   </section>
 
+  </div>
 </main>
 
 <footer class="site">
